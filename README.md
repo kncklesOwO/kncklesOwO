@@ -4,7 +4,10 @@
   <img src="./mushoku-tensei-anime.gif" width="100%">
 </div>
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=java,idea,cs,vscode,arduino&theme=dark" width="100%" />
+<p align="center">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" width="50"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" width="50"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" width="50"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/arduino/arduino-original.svg" width="50"/>
 </p>
 
