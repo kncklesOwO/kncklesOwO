@@ -3,7 +3,8 @@
 </p>
 
 <div align="center">
-  <img src="./tenor.gif" width="100%">
+  <img src="./tenor.gif" width="500%">
+  <img src="./happy-birthday-happy-birthday-daniel.gif" width="500%">
 </div>
 
 <img src="https://skillicons.dev/icons?i=java,idea,cs,vscode,arduino,lua,robloxstudio&theme=dark" width="100%" />
