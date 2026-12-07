@@ -6,5 +6,5 @@
   <img src="./tenor.gif" width="100%">
 </div>
 
-<img src="https://skillicons.dev/icons?i=java,idea,cs,vscode,arduino&theme=dark" width="100%" />
+<img src="https://skillicons.dev/icons?i=java,idea,cs,vscode,arduino,lua,robloxstudio&theme=dark" width="100%" />
 
